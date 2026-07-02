@@ -1,0 +1,30 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/build/Debug",
+	"dir-cur-src" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS",
+	"dir-top-bld" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/build/Debug",
+	"dir-top-src" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"D:\\210411-19\\workspace\\Programing\\GameTraining\\02_PongGame\\06_PongGame_ECS\\src"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/build/Debug/CMakeFiles/PongGame.dir",
+	"sources" : 
+	{
+		"CMakeFiles/PongGame.dir/src/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/src/main.cpp"
+		}
+	}
+}

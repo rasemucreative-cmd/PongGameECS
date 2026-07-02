@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/build/Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\210411-19\\workspace\\Programing\\GameTraining\\02_PongGame\\06_PongGame_ECS\\src /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++20 -MDd -Zi /EHsc /utf-8 @CMakeFiles\\PongGame.dir\\src\\main.cpp.obj.modmap /FoCMakeFiles\\PongGame.dir\\src\\main.cpp.obj /FdCMakeFiles\\PongGame.dir\\ /FS -c D:\\210411-19\\workspace\\Programing\\GameTraining\\02_PongGame\\06_PongGame_ECS\\src\\main.cpp",
+  "file": "D:\\210411-19\\workspace\\Programing\\GameTraining\\02_PongGame\\06_PongGame_ECS\\src\\main.cpp",
+  "output": "CMakeFiles\\PongGame.dir\\src\\main.cpp.obj"
+}
+]

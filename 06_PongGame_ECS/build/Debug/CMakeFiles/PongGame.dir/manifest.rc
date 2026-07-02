@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/210411-19/workspace/Programing/GameTraining/02_PongGame/06_PongGame_ECS/build/Debug/CMakeFiles/PongGame.dir/embed.manifest"

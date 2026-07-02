@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\PongGame.dir\\src\\main.cpp.obj",
+            "outputs": [
+                "D:\\210411-19\\workspace\\Programing\\GameTraining\\02_PongGame\\06_PongGame_ECS\\build\\Debug\\vc140.pdb",
+                "CMakeFiles\\PongGame.dir\\src\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}
